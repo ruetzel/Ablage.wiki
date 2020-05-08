@@ -1,6 +1,6 @@
 Links Oben: Gebhard Müller Platz bei Staatsgallerie Wagenburgtunnel
 
-Mitte Oben: Kurt Georg Keisinger Platz beim Hauptbahnhof
+Mitte Oben: Kurt Georg Kiesinger Platz beim Hauptbahnhof
 
 Rechts Oben: Charlottenplatz
 
